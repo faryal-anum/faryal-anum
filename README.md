@@ -7,7 +7,7 @@
 ![Design](https://img.shields.io/badge/Design-Social%20Media%20%7C%20Branding-C99A3C)
 ![Research](https://img.shields.io/badge/Research-Trustworthy%20AI-8B7CF0)
 
-I build intelligent software and design the interfaces people actually enjoy using. My work sits at the intersection of software engineering, artificial intelligence, mobile development, and graphic design, from LLM testing toolkits and privacy preserving document intelligence to flagship Flutter apps and premium social media design systems.
+I build intelligent software and design the interfaces people actually enjoy using. My work sits at the intersection of software engineering, artificial intelligence, mobile development, and graphic design, from TrustLens AI auditing and LLM testing toolkits to privacy preserving document intelligence, flagship Flutter apps and premium social media design systems.
 
 **MS in Software Engineering**, University of Engineering and Technology (UET).
 
@@ -44,6 +44,7 @@ Design services: UI/UX design for mobile apps and websites, social media posts, 
 
 | Project | What it does |
 |---|---|
+| [trustlens-ai-auditor](https://github.com/faryal-anum/trustlens-ai-auditor) | Flagship trustworthy AI auditor: fairness, calibration, robustness, drift, explainability and leakage checks with a 0 to 100 trust score, release gates, model cards and an HTML dashboard |
 | [llm-consistency-testing-toolkit](https://github.com/faryal-anum/llm-consistency-testing-toolkit) | Tests whether an LLM answers the same question consistently across paraphrases, with contradiction and numeric checks |
 | [drone-mission-planner-nlp](https://github.com/faryal-anum/drone-mission-planner-nlp) | Converts natural language instructions into executable drone mission plans with safety validation |
 | [sensitive-document-detector](https://github.com/faryal-anum/sensitive-document-detector) | Privacy preserving detection and redaction of sensitive identifiers in documents |
