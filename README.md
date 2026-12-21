@@ -55,7 +55,6 @@ Every project includes working code, unit tests, examples, architecture diagrams
 ## Highlights
 
 - Presented at **Multilingual Dialogues 2026**, VIZJA University, Poland
-- Papers currently **under review**, including *Harness Engineering for AI Coding Agents: How Guardrails and Sandboxing Affect Code Quality and Safety*, with additional papers under review
 - Mentor student startups at an incubation centre
 
 ## Research interests
