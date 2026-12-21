@@ -36,8 +36,9 @@ Flagship Flutter applications with multi screen architecture, hand painted chart
 | Portfolio | Highlights |
 |---|---|
 | [graphic-design-portfolio](https://github.com/faryal-anum/graphic-design-portfolio) | Social media design concepts across real estate, skincare, restaurants, bakery, coffee shops, gyms, salons, jewelry, and candles, with a full design system |
+| [ui-ux-design-showcase](https://github.com/faryal-anum/ui-ux-design-showcase) | Original mobile and web UI design concepts presented as full screen boards: coworking booking, finance, food delivery, travel, and a dark portfolio website, each with its own palette and design system |
 
-Design services: social media posts, Instagram stories, branding, and marketing creatives, built on consistent palettes, typography pairing, and layout rules so every feed looks like one premium brand.
+Design services: UI/UX design for mobile apps and websites, social media posts, Instagram stories, branding, and marketing creatives, built on consistent palettes, typography pairing, and layout rules so every feed looks like one premium brand.
 
 ## Research and engineering projects
 
