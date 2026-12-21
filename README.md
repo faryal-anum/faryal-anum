@@ -1,28 +1,90 @@
 # Faryal Anum
 
-Lecturer in Software Engineering at the NASTP Institute of Information Technology (NIIT), Lahore, Pakistan. MS in Software Engineering from the University of Engineering and Technology (UET) Lahore, CGPA 3.92/4.00.
+### Software Engineer · Graphic Designer
 
-My research sits at the intersection of software engineering and artificial intelligence: how intelligent systems can be tested, verified, and trusted in real world use.
+![Software Engineering](https://img.shields.io/badge/Software%20Engineering-AI%20Systems-17121F)
+![Mobile](https://img.shields.io/badge/Mobile-Flutter%20%7C%20Dart-02569B)
+![Design](https://img.shields.io/badge/Design-Social%20Media%20%7C%20Branding-C99A3C)
+![Research](https://img.shields.io/badge/Research-Trustworthy%20AI-8B7CF0)
+
+I build intelligent software and design the interfaces people actually enjoy using. My work sits at the intersection of software engineering, artificial intelligence, mobile development, and graphic design, from LLM testing toolkits and privacy preserving document intelligence to flagship Flutter apps and premium social media design systems.
+
+**MS in Software Engineering**, University of Engineering and Technology (UET).
+
+---
+
+## What I do
+
+| Discipline | Focus |
+|---|---|
+| Software engineering | Intelligent systems that are tested, verified, secure, and trusted in real world use |
+| Artificial intelligence | Trustworthy AI, LLM evaluation, NLP for low resource languages, privacy preserving systems |
+| Mobile development | Production grade Flutter apps with clean architecture, custom charts, and polished design systems |
+| Graphic design | Social media posts, Instagram stories, branding, and marketing creatives for premium brands |
+
+## Mobile apps
+
+Flagship Flutter applications with multi screen architecture, hand painted charts, dark and light themes, and unit tested logic.
+
+| App | Highlights |
+|---|---|
+| [study-planner-mobile-app](https://github.com/faryal-anum/study-planner-mobile-app) | Smart scheduling, Pomodoro focus timer, streaks, weekly analytics, subjects and timetable |
+| [expense-tracker-mobile-app](https://github.com/faryal-anum/expense-tracker-mobile-app) | Accounts and wallets, category budgets, recurring expenses, savings goals, spending analytics |
+
+## Design
+
+| Portfolio | Highlights |
+|---|---|
+| [graphic-design-portfolio](https://github.com/faryal-anum/graphic-design-portfolio) | Social media design concepts across real estate, skincare, restaurants, bakery, coffee shops, gyms, salons, jewelry, and candles, with a full design system |
+
+Design services: social media posts, Instagram stories, branding, and marketing creatives, built on consistent palettes, typography pairing, and layout rules so every feed looks like one premium brand.
+
+## Research and engineering projects
+
+| Project | What it does |
+|---|---|
+| [llm-consistency-testing-toolkit](https://github.com/faryal-anum/llm-consistency-testing-toolkit) | Tests whether an LLM answers the same question consistently across paraphrases, with contradiction and numeric checks |
+| [drone-mission-planner-nlp](https://github.com/faryal-anum/drone-mission-planner-nlp) | Converts natural language instructions into executable drone mission plans with safety validation |
+| [sensitive-document-detector](https://github.com/faryal-anum/sensitive-document-detector) | Privacy preserving detection and redaction of sensitive identifiers in documents |
+| [roman-urdu-emotion-classifier](https://github.com/faryal-anum/roman-urdu-emotion-classifier) | Fine grained emotion recognition and empathetic dialogue for low resource Roman Urdu |
+| [software-testing-lab](https://github.com/faryal-anum/software-testing-lab) | Equivalence partitioning, boundary values, decision tables, state transitions, and defect triage |
+
+Every project includes working code, unit tests, examples, architecture diagrams, and design documentation.
+
+## Highlights
+
+- Presented at **Multilingual Dialogues 2026**, VIZJA University, Poland
+- Papers currently **under review**, including *Harness Engineering for AI Coding Agents: How Guardrails and Sandboxing Affect Code Quality and Safety*, with additional papers under review
+- Mentor student startups at an incubation centre
 
 ## Research interests
 
 - Trustworthy AI and AI system testing
-- Model driven engineering
-- Multi agent and multi robot decision systems
-- Software quality and empirical software engineering
+- Model driven engineering and software architecture quality
+- Natural language processing for low resource languages
+- Privacy preserving and secure software systems
+- Software quality, reliability, and empirical software engineering
 
-## Projects
+## Selected latest projects
 
-- **llm-consistency-testing-toolkit** — testing whether an LLM answers the same question consistently across paraphrases.
-- **software-testing-lab** — equivalence partitioning, boundary value analysis, and defect triage examples for students.
-- **multi-robot-task-allocation-demo** — educational simulation of heterogeneous robot task allocation for farm automation.
-- **artemis-artist-platform** — prototype of my final year project, a platform for exclusive Pakistani artists.
+- Advanced NLP framework for natural language instruction understanding and automated generation of executable drone mission plans in the Pakistani context
+- Privacy preserving NLP for sensitive document detection and anomaly identification in multilingual documents using differential privacy and LLM based embeddings
+- Fine grained emotion recognition and culturally sensitive empathetic dialogue generation using NLP for mental health support in low resource Roman Urdu
+- Advanced NLP framework for automated risk map generation from textual engineering reports and safety logs in subsurface utility networks
+- Multi cloud resource monitoring and optimization platform
+- Service reliability score and risk prediction system
+- Self adaptive alert threshold optimization system
+- Auto scaling resource management system
+- Intelligent error budget management system
+- Real time deepfake detection and media authenticity system
+- Automated software vulnerability detection and risk analysis platform
 
-## Background
+## Tech stack
 
-My MS thesis explored hybrid task allocation for multi robot agricultural systems using Deep Q Networks and Model Driven Engineering. I teach software engineering courses and work with student startups at an incubation centre.
+**Engineering:** Python · Dart · Flutter · PyTorch · TensorFlow · Scikit-learn · JavaScript · HTML/CSS · Git and GitHub · LaTeX
 
-## Contact
+**Design:** Canva · Adobe Photoshop · CSS design systems · Typography and colour systems
 
-- Faculty profile: https://niit.edu.pk/our-faculty/faryal-anum/
-- Location: Lahore, Pakistan
+---
+
+GitHub: [github.com/faryal-anum](https://github.com/faryal-anum)
