@@ -46,6 +46,7 @@ Design services: UI/UX design for mobile apps and websites, social media posts, 
 |---|---|
 | [trustlens-ai-auditor](https://github.com/faryal-anum/trustlens-ai-auditor) | Flagship trustworthy AI auditor: fairness, calibration, robustness, drift, explainability and leakage checks with a 0 to 100 trust score, release gates, model cards and an HTML dashboard |
 | [llm-consistency-testing-toolkit](https://github.com/faryal-anum/llm-consistency-testing-toolkit) | Tests whether an LLM answers the same question consistently across paraphrases, with contradiction and numeric checks |
+| [agent-skills-library](https://github.com/faryal-anum/agent-skills-library) | Curated library of 25 reusable AI agent skills for software engineering, with a searchable catalog, validator, recommender, and CLI |
 | [drone-mission-planner-nlp](https://github.com/faryal-anum/drone-mission-planner-nlp) | Converts natural language instructions into executable drone mission plans with safety validation |
 | [sensitive-document-detector](https://github.com/faryal-anum/sensitive-document-detector) | Privacy preserving detection and redaction of sensitive identifiers in documents |
 | [roman-urdu-emotion-classifier](https://github.com/faryal-anum/roman-urdu-emotion-classifier) | Fine grained emotion recognition and empathetic dialogue for low resource Roman Urdu |
