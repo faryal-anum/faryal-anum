@@ -45,6 +45,7 @@ Design services: UI/UX design for mobile apps and websites, social media posts, 
 | Project | What it does |
 |---|---|
 | [rag-citation-verifier](https://github.com/faryal-anum/rag-citation-verifier) | Verifies RAG answer claims against cited sources with groundedness score and release gate |
+| [mcp-tool-contract-tester](https://github.com/faryal-anum/mcp-tool-contract-tester) | Contract tests for MCP tools: schema and safety linting, call validation, breaking change diff with semver advice, scored release gate |
 | [trustlens-ai-auditor](https://github.com/faryal-anum/trustlens-ai-auditor) | Flagship trustworthy AI auditor: fairness, calibration, robustness, drift, explainability and leakage checks with a 0 to 100 trust score, release gates, model cards and an HTML dashboard |
 | [llm-consistency-testing-toolkit](https://github.com/faryal-anum/llm-consistency-testing-toolkit) | Tests whether an LLM answers the same question consistently across paraphrases, with contradiction and numeric checks |
 | [agent-skills-library](https://github.com/faryal-anum/agent-skills-library) | Curated library of 25 reusable AI agent skills for software engineering, with a searchable catalog, validator, recommender, and CLI |
