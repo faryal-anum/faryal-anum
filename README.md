@@ -29,7 +29,7 @@ Flagship Flutter applications with multi screen architecture, hand painted chart
 | App | Highlights |
 |---|---|
 | [study-planner-mobile-app](https://github.com/faryal-anum/study-planner-mobile-app) | Smart scheduling, Pomodoro focus timer, streaks, weekly analytics, subjects and timetable |
-| [expense-tracker-mobile-app](https://github.com/faryal-anum/expense-tracker-mobile-app) | Accounts and wallets, category budgets, recurring expenses, savings goals, spending analytics |
+| [expense-tracker-mobile-app](https://github.com/faryal-anum/expense-tracker-mobile-app) | On device AI coach with natural language money questions, accounts and wallets, category budgets, recurring expenses, savings goals, spending analytics |
 
 ## Design
 
@@ -46,6 +46,7 @@ Design services: UI/UX design for mobile apps and websites, social media posts, 
 |---|---|
 | [rag-citation-verifier](https://github.com/faryal-anum/rag-citation-verifier) | Verifies RAG answer claims against cited sources with groundedness score and release gate |
 | [mcp-tool-contract-tester](https://github.com/faryal-anum/mcp-tool-contract-tester) | Contract tests for MCP tools: schema and safety linting, call validation, breaking change diff with semver advice, scored release gate |
+| [agent-trace-regression-kit](https://github.com/faryal-anum/agent-trace-regression-kit) | Golden trace regression testing for AI agents: tool call sequence diff, argument drift, approval and budget checks, flakiness scoring, scored release gate |
 | [trustlens-ai-auditor](https://github.com/faryal-anum/trustlens-ai-auditor) | Flagship trustworthy AI auditor: fairness, calibration, robustness, drift, explainability and leakage checks with a 0 to 100 trust score, release gates, model cards and an HTML dashboard |
 | [llm-consistency-testing-toolkit](https://github.com/faryal-anum/llm-consistency-testing-toolkit) | Tests whether an LLM answers the same question consistently across paraphrases, with contradiction and numeric checks |
 | [agent-skills-library](https://github.com/faryal-anum/agent-skills-library) | Curated library of 25 reusable AI agent skills for software engineering, with a searchable catalog, validator, recommender, and CLI |
