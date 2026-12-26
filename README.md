@@ -35,7 +35,7 @@ Flagship Flutter applications with multi screen architecture, hand painted chart
 
 | Portfolio | Highlights |
 |---|---|
-| [graphic-design-portfolio](https://github.com/faryal-anum/graphic-design-portfolio) | Social media design concepts across real estate, skincare, restaurants, bakery, coffee shops, gyms, salons, jewelry, and candles, with a full design system |
+| [graphic-design-portfolio](https://github.com/faryal-anum/graphic-design-portfolio) | Social media design concepts across real estate, skincare, restaurants, bakery, coffee shops, gyms, salons, jewelry, and candles, plus Liquid Glass fintech launch and Noir Gold hospitality social kits, with a full design system |
 | [ui-ux-design-showcase](https://github.com/faryal-anum/ui-ux-design-showcase) | Original mobile and web UI design concepts presented as full screen boards: coworking booking, finance, food delivery, travel, a Liquid Glass wellness banking board, and a dark portfolio website, each with its own palette and design system |
 
 Design services: UI/UX design for mobile apps and websites, social media posts, Instagram stories, branding, and marketing creatives, built on consistent palettes, typography pairing, and layout rules so every feed looks like one premium brand.
@@ -46,6 +46,7 @@ Design services: UI/UX design for mobile apps and websites, social media posts, 
 |---|---|
 | [trustlens-ai-auditor](https://github.com/faryal-anum/trustlens-ai-auditor) | Flagship trustworthy AI auditor: fairness, calibration, robustness, drift, explainability and leakage checks with a 0 to 100 trust score, release gates, model cards and an HTML dashboard |
 | [llm-consistency-testing-toolkit](https://github.com/faryal-anum/llm-consistency-testing-toolkit) | Tests whether an LLM answers the same question consistently across paraphrases, with contradiction and numeric checks |
+| [prompt-injection-defense-lab](https://github.com/faryal-anum/prompt-injection-defense-lab) | Detect, sanitise and measure prompt injection in untrusted documents and tool output before it reaches an LLM: 92 labelled cases, explainable signals, sanitizer, F1 gated CI, 181 tests |
 | [agent-skill-security-scanner](https://github.com/faryal-anum/agent-skill-security-scanner) | Offline security scanner for AI agent skill files: 63 rules for prompt injection, dangerous shell commands, credential access and data exfiltration, with SARIF, HTML and Markdown reports and 172 tests |
 | [agent-skills-library](https://github.com/faryal-anum/agent-skills-library) | Curated library of 25 reusable AI agent skills for software engineering, with a searchable catalog, validator, recommender, and CLI |
 | [drone-mission-planner-nlp](https://github.com/faryal-anum/drone-mission-planner-nlp) | Converts natural language instructions into executable drone mission plans with safety validation |
