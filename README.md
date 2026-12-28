@@ -2,6 +2,14 @@
 
 ### Software Engineer · Graphic Designer
 
+## ▶ Playable demos — open and play instantly
+
+| Demo | What it is |
+|---|---|
+| [🛺 Rickshaw Rush](https://faryal-anum.github.io/rickshaw-rush-karachi/) | Karachi traffic game: weave a truck-art rickshaw past buses and decorated trucks, collect chai, chain near-miss combos. Pure canvas JavaScript, tested logic. [Code](https://github.com/faryal-anum/rickshaw-rush-karachi) |
+| [🚆 Pak Railway Train Simulator](https://faryal-anum.github.io/pak-railway-train-simulator/) | Drive a train through stations with signals, speed control and a live cab view. [Code](https://github.com/faryal-anum/pak-railway-train-simulator) |
+
+
 ![Software Engineering](https://img.shields.io/badge/Software%20Engineering-AI%20Systems-17121F)
 ![Mobile](https://img.shields.io/badge/Mobile-Flutter%20%7C%20Dart-02569B)
 ![Design](https://img.shields.io/badge/Design-Social%20Media%20%7C%20Branding-C99A3C)
