@@ -29,7 +29,7 @@ Flagship Flutter applications with multi screen architecture, hand painted chart
 | App | Highlights |
 |---|---|
 | [study-planner-mobile-app](https://github.com/faryal-anum/study-planner-mobile-app) | Smart scheduling, Pomodoro focus timer, streaks, weekly analytics, subjects and timetable |
-| [expense-tracker-mobile-app](https://github.com/faryal-anum/expense-tracker-mobile-app) | Accounts and wallets, category budgets, recurring expenses, savings goals, spending analytics |
+| [expense-tracker-mobile-app](https://github.com/faryal-anum/expense-tracker-mobile-app) | Accounts and wallets, category budgets, Subscription Radar with renewal calendar and savings simulator, savings goals, spending analytics |
 
 ## Design
 
@@ -54,6 +54,7 @@ Design services: UI/UX design for mobile apps and websites, social media posts, 
 | [sensitive-document-detector](https://github.com/faryal-anum/sensitive-document-detector) | Privacy preserving detection and redaction of sensitive identifiers in documents |
 | [roman-urdu-emotion-classifier](https://github.com/faryal-anum/roman-urdu-emotion-classifier) | Fine grained emotion recognition and empathetic dialogue for low resource Roman Urdu |
 | [software-testing-lab](https://github.com/faryal-anum/software-testing-lab) | Equivalence partitioning, boundary values, decision tables, state transitions, and defect triage |
+| [generative-ui-contract-tester](https://github.com/faryal-anum/generative-ui-contract-tester) | Contract testing for generative UI: validates agent-generated UI specs for accessibility, unsafe actions, design tokens and data-binding safety, 52 rules and 181 tests |
 
 Every project includes working code, unit tests, examples, architecture diagrams, and design documentation.
 
