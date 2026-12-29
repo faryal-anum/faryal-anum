@@ -8,6 +8,7 @@
 |---|---|
 | [🛺 Rickshaw Rush](https://faryal-anum.github.io/rickshaw-rush-karachi/) | Karachi traffic game: weave a truck-art rickshaw past buses and decorated trucks, collect chai, chain near-miss combos. Pure canvas JavaScript, tested logic. [Code](https://github.com/faryal-anum/rickshaw-rush-karachi) |
 | [🚆 Pak Railway Train Simulator](https://faryal-anum.github.io/pak-railway-train-simulator/) | Drive a train through stations with signals, speed control and a live cab view. [Code](https://github.com/faryal-anum/pak-railway-train-simulator) |
+| [Truck Art Studio](https://faryal-anum.github.io/truck-art-studio/) | Interactive truck art panel designer with PNG download. [Code](https://github.com/faryal-anum/truck-art-studio) 
 
 
 ![Software Engineering](https://img.shields.io/badge/Software%20Engineering-AI%20Systems-17121F)
