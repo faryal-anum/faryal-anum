@@ -11,7 +11,7 @@
 | [Truck Art Studio](https://faryal-anum.github.io/truck-art-studio/) | Interactive truck art panel designer with PNG download. [Code](https://github.com/faryal-anum/truck-art-studio) 
 | [Street Cricket Champion](https://faryal-anum.github.io/street-cricket-champion/) | Playable street cricket chase: 12 balls, 3 wickets, time your shot under floodlights. [Code](https://github.com/faryal-anum/street-cricket-champion) |
 | [☕ Chai Dhaba Tycoon](https://faryal-anum.github.io/chai-dhaba-tycoon/) | Playable chai dhaba management game: cook masala chai, samosas and parathas on three burners, serve customers before patience runs out, earn tips and grow day by day. [Code](https://github.com/faryal-anum/chai-dhaba-tycoon) | 
-
+| [Basant Sky Duel](https://faryal-anum.github.io/basant-sky-duel/) | Kite fighting game: dive to cut rival strings, bo kata, wind gusts and string tension. [Code](https://github.com/faryal-anum/basant-sky-duel) 
 
 ![Software Engineering](https://img.shields.io/badge/Software%20Engineering-AI%20Systems-17121F)
 ![Mobile](https://img.shields.io/badge/Mobile-Flutter%20%7C%20Dart-02569B)
