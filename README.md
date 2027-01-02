@@ -2,6 +2,17 @@
 
 ### Software Engineer · Graphic Designer
 
+
+
+## Research flagships
+
+| Project | What it is |
+|---|---|
+| [TrustLens AI Auditor](https://github.com/faryal-anum/trustlens-ai-auditor) · [Live demo](https://faryal-anum.github.io/trustlens-ai-auditor/) | Trustworthy AI auditor for ML and LLM classifiers with fairness, calibration, robustness, drift, explainability and leakage release gates, a fault injection benchmark, and 84 tests. |
+| [llm-consistency-testing-toolkit](https://github.com/faryal-anum/llm-consistency-testing-toolkit) | Toolkit for testing LLM output consistency across repeated and paraphrased prompts. |
+| [rag-citation-verifier](https://github.com/faryal-anum/rag-citation-verifier) | Verifier that checks RAG answers against their cited sources. |
+| [agent-skills-library](https://github.com/faryal-anum/agent-skills-library) | Library of reusable skills and patterns for AI agents. |
+
 ## ▶ Playable demos — open and play instantly
 
 | Demo | What it is |
